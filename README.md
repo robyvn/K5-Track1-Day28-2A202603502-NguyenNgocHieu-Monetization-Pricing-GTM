@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Ngọc Hiếu
+- Mã học viên: 2A202603502
+- Lớp: K5 · Track 1
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc vận hành duyệt gói 40 ghế với giá đề xuất 140.000 đồng/ghế/tháng và 150 đồng/phút vượt 16.000 phút dùng chung.
+- Dòng 2 · Mỗi đơn vị có lãi không: Với mức dùng điển hình, hợp đồng 40 ghế tạo 3.784.604 đồng lãi gộp mỗi tháng, tương ứng biên 67,58%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Đề xuất thử Harbor Docs trên Teams tại 3 doanh nghiệp, cho điều phối viên duyệt biên bản và kiểm thử lấy lại dữ liệu trước khi ký.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Không hỏi lại. Bạn đọc trả lời được cả ba ý. | Giữ nguyên sau khi đọc thử. Trước khi thử, đã rút gọn phần chi phí mỗi job và tình huống gửi biên bản trên Teams để trang dễ đọc hơn. |
